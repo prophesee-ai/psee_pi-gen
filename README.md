@@ -1,6 +1,8 @@
-# PSEE drivers in pi-gen
+# PSEE drivers in pi-gen (based on arm64)
 
 This fork maintains prophesee's build process to distribute images for raspberry pi.
+
+It is based on arm64 branch. As of now we do not support any other version.
 
 The installed drivers/packages are:
 * [sensor drivers](https://github.com/prophesee-ai/rpi-sensor-drivers)
