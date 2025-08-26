@@ -1,3 +1,13 @@
+# PSEE drivers in pi-gen
+
+This fork maintains prophesee's build process to distribute images for raspberry pi.
+
+The installed drivers/packages are:
+* [sensor drivers](https://github.com/prophesee-ai/rpi-sensor-drivers)
+* [openeb (patched 5.1.1)](https://github.com/prophesee-ai/openeb)
+
+> We strongly suggest building the images on raspberry pi as we encountered inconsistent problems on our x86 test systems.
+
 # pi-gen
 
 Tool used to create Raspberry Pi OS images, and custom images based on Raspberry Pi OS,
