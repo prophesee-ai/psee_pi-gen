@@ -1,4 +1,5 @@
-raspberrypi-kernel-headers
+linux-headers-rpi-v8
+linux-headers-rpi-2712
 build-essential
 dkms
 # Required for v4l-utils build
@@ -22,7 +23,6 @@ clang
 # openeb dependencies
 apt-utils
 build-essential
-software-properties-common
 wget
 unzip
 curl
@@ -36,7 +36,7 @@ libhdf5-dev
 hdf5-tools
 libglew-dev
 libglfw3-dev
-libcanberra-gtk-module
+libcanberra-gtk3-module
 ffmpeg
 pybind11-dev
 libgl1-mesa-dev
