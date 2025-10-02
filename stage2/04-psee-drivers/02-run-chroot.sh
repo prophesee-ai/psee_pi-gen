@@ -13,8 +13,8 @@ if ! dkms status | grep psee_sensor_drivers; then
     #dkms remove -m psee_sensor_drivers -v 1.0
     dkms add .
 fi
-dkms build -m psee_sensor_drivers -v 1.0 -k ${KERNEL_VERSION}
-dkms install -m psee_sensor_drivers -v 1.0 -k ${KERNEL_VERSION}
+dkms build -m psee_sensor_drivers -v 1.0.1 -k ${KERNEL_VERSION}
+dkms install -m psee_sensor_drivers -v 1.0.1 -k ${KERNEL_VERSION}
 cp rp5_setup_v4l.sh /home/pi/rp5_setup_v4l.sh
 
 # dtbo installation sometimes fails with dkms, so we do it manually
@@ -45,7 +45,7 @@ if [ -d "/usr/local/share/metavision" ]; then
 else
     mkdir -p build && cd build
     cmake -DCMAKE_BUILD_TYPE=Release -DUSE_OPENGL_ES3=ON ..
-    make -j12
+    make -j2
     make install
 fi
 
