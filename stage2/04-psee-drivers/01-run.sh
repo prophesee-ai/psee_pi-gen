@@ -9,7 +9,7 @@ cd repos
 if [ -d "rpi-sensor-drivers" ]; then
     echo "Skipping clone of rpi-sensor-drivers"
 else
-    git clone https://github.com/prophesee-ai/rpi-sensor-drivers.git
+    git clone --branch release/v1.0.1 https://github.com/prophesee-ai/rpi-sensor-drivers.git
     cd rpi-sensor-drivers
     make prepare
     cd ..
